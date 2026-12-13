@@ -655,6 +655,15 @@
                                 class="chip">Pixi.js</span>
                             </div>
                     </a>
+
+                    <a class="card" href="#" role="button" data-project="crash" aria-haspopup="dialog">
+                        <h3>Crash Game</h3>
+                        <p>A classic crash game that player has to cash out before it poped.</p>
+                        <div class="chips"><span class="chip">Javascript</span>
+                        <span
+                                class="chip">Html/css</span>
+                            </div>
+                    </a>
                 </div>
             </div>
         </section>
@@ -778,9 +787,17 @@
                     tag: 'Web physics Game', title: `Powder flight`, lead: 'A Physics based web game.',
                     stats: [['physics', 'mimic real world physics'], ['layout', 'responsive layout that works on all browsers'], ['Control', 'works on all devices']],
                     concept: 'a mini physics web game, instant loading with barely any assets in it',
-                    built: ['the complete game', 'can be adjusted or extended with new features'],
+                    built: ['the complete game with client and server connected', 'can be adjusted or extended with new features'],
                     link: "https://powder-flight-0a0c6b0cb9fa.herokuapp.com/",
                     tech: ['Typescript', 'Web Physics']
+                },
+               crash: {
+                    tag: 'Crash Game', title: `Crash Game`, lead: 'A classic crasb web game.',
+                    stats: [['real time', 'player gets to see the multipliers increasing'], ['cash out', 'player has to cash out before it crashed or sets a auto cash out'], ['controls', 'simple and easy form controls to let player pick the bet correctly']],
+                    concept: 'a 99% rtp crash game that plays in real time, with different bet levels to pickk from',
+                    built: ['the complete game', 'can be adjusted or extended with new features, or tweak the rtp'],
+                    link: "https://updraft-a958d9326d01.herokuapp.com/",
+                    tech: ['Javascript', 'Html/css']
                 },
             };
             var d = document.getElementById('modal'), c = document.getElementById('m-content'), last = null;
