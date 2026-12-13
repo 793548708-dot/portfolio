@@ -721,42 +721,48 @@
                     tag: 'Math · Slot Game', title: 'Gates of Athena', lead: 'A Slot game similar to Gates of Olympus from Pracmatic.',
                     stats: [['Game Math', 'simulated in billion runs'], ['Buy Bonus Mode', '100x buys directly into bonus'], ['Simulator App', 'Plays and sees the game']],
                     concept: '6 x 5 cascade game, 8+ anyway pays, 4 High symbols, 5 Low Symbols, 1 wild, 1 plus multiplier and 1 multipcation multiplier symblols, free spins trigger with 3+ scatters',
-                    built: ['Math simulation program', 'Simulator Frontend with some visuals to enable play', '96% RTP  in all modes', 'https://my-gates-of-athena-frontend-f60c33ed9e99.herokuapp.com'],
+                    built: ['Math simulation program', 'Simulator Frontend with some visuals to enable play', '96% RTP  in all modes'],
+                    link: "https://my-gates-of-athena-frontend-f60c33ed9e99.herokuapp.com",
                     tech: ['Typescript', 'Go', 'Math']
                 },
                 cat: {
                     tag: 'Math · Slot Game', title: 'The cat party', lead: 'A Slot game similar to The Dog House from Pracmatic.',
                     stats: [['Game Math', 'simulated in billion runs'], ['Buy Bonus Mode', '100x buys directly into bonus'], ['Simulator App', 'Plays and sees the game']],
                     concept: '5 x 3 paylines game,  6 High symbols, 5 Low Symbols, 1 wild with x2 or x3 multipliers,  free spins trigger with 3 scatters',
-                    built: ['Math simulation program', 'Simulator Frontend with some visuals to enable play', '96% RTP  in all modes', 'https://my-the-cat-party-frontend-1899d27bb0c3.herokuapp.com'],
+                    built: ['Math simulation program', 'Simulator Frontend with some visuals to enable play', '96% RTP  in all modes'],
+                    link: "https://my-the-cat-party-frontend-1899d27bb0c3.herokuapp.com",
                     tech: ['Typescript', 'Go', 'Math']
                 },
                 fruits: {
                     tag: 'Math · Slot Game', title: 'Delicious Fruits', lead: 'A Slot game similar to Sugar Rush from Pracmatic.',
                     stats: [['Game Math', 'simulated in billion runs'], ['Buy Bonus Mode', '100x buys directly into bonus'], ['Simulator App', 'Plays and sees the game']],
                     concept: '7 x 7 cascade game,  4 High symbols, 3 Low Symbols,  free spins trigger with 3+ scatters',
-                    built: ['Math simulation program', 'Simulator Frontend with some visuals to enable play', '96% RTP in all modes', 'https://my-sugar-rush-frontend-b705fa2cd619.herokuapp.com'],
+                    built: ['Math simulation program', 'Simulator Frontend with some visuals to enable play', '96% RTP in all modes'],
+                    link: "https://my-sugar-rush-frontend-b705fa2cd619.herokuapp.com",
                     tech: ['Typescript', 'Go', 'Math']
                 },
                 book: {
                     tag: 'Math · Slot Game', title: `Lauren's relic riches`, lead: 'A Slot game similar to Book of Ra™ Deluxe from Novomatic.',
                     stats: [['Game Math', 'simulated in billion runs'], ['Buy Bonus Mode', '100x buys directly into bonus'], ['Golden Mode', '1.5x the cost, more likely triggers bonus game'], ['Simulator App', 'Plays and sees the game']],
                     concept: '5 x 3 paylines game,  4 High symbols, 5 Low Symbols, 10 lines, free spins trigger with 3+ scatters, expanding symbols',
-                    built: ['Math simulation program', 'Simulator Frontend with some visuals to enable play', '96% RTP in all modes', 'https://my-laurens-relic-riches-fronte-eedf4508f8e1.herokuapp.com'],
+                    built: ['Math simulation program', 'Simulator Frontend with some visuals to enable play', '96% RTP in all modes'],
+                    link: "https://my-laurens-relic-riches-fronte-eedf4508f8e1.herokuapp.com",
                     tech: ['Typescript', 'Go', 'Math']
                 },
                 fishing: {
                     tag: 'Math · Slot Game', title: `Christmas Fishing Bonanza`, lead: 'A Slot game similar to Big Bass Bonanza from Pracmatic.',
                     stats: [['Game Math', 'simulated in billion runs'], ['Buy Bonus Mode', '100x buys directly into bonus'], ['Golden Mode', '1.5x the cost, more likely triggers bonus game'], ['Simulator App', 'Plays and sees the game']],
                     concept: '5 x 3 paylines game,  4 High symbols, 5 Low Symbols, 10 lines,  free spins trigger with 3+ scatters, fish collecting and progressing bonus',
-                    built: ['Math simulation program', 'Simulator Frontend with some visuals to enable play', '96% RTP in all modes', 'https://my-ch-fishing-bonanza-frontend-6d48510cfd6f.herokuapp.com'],
+                    built: ['Math simulation program', 'Simulator Frontend with some visuals to enable play', '96% RTP in all modes'],
+                    link: "https://my-ch-fishing-bonanza-frontend-6d48510cfd6f.herokuapp.com",
                     tech: ['Typescript', 'Go', 'Math']
                 },
                 framework: {
                     tag: 'Math · Slot Game', title: `Slot framework`, lead: 'A Slot frame that spins and display wins.',
                     stats: [['Reel spin', 'reel spins and slam stop'], ['wins presentation', 'shows how much has won, the lines, the payouts, highlight symbols'], ['Responsive', 'game adapts to different screen sizes']],
                     concept: '5 x 3 paylines game,  10 lines, reel spins, responsive layout, win presentation',
-                    built: ['Module slot framework modules', 'can be extended easily or adds more features on top',  'https://slot-framework-c966a2f30300.herokuapp.com/'],
+                    built: ['Module slot framework modules', 'can be extended easily or adds more features on top'],
+                    link: "https://slot-framework-c966a2f30300.herokuapp.com/",
                     tech: ['Typescript', 'Math']
                 },
             };
@@ -768,6 +774,8 @@
                     + '<div class="m-stats">' + p.stats.map(function (x) { return '<div class="stat"><b>' + esc(x[0]) + '</b><span>' + esc(x[1]) + '</span></div>' }).join('') + '</div>'
                     + '<h4>Concept</h4><p>' + esc(p.concept) + '</p>'
                     + '<h4>What I built</h4><ul>' + p.built.map(function (x) { return '<li>' + esc(x) + '</li>' }).join('') + '</ul>'
+                    + '<h4>Link</h4>'
+                    + `<a style="text-decoration: underline;" href="${p.link}" target="_blank">${p.link}</a>`
                     + '<h4>Tech stack</h4><div class="chips">' + p.tech.map(function (x) { return '<span class="chip">' + esc(x) + '</span>' }).join('') + '</div>'
                     + '<div class="btns"><a class="btn p" href="#top" data-close>Close</a></div>';
                 d.querySelector('.m-body').scrollTop = 0;
